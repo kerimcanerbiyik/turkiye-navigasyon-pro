@@ -1,0 +1,6 @@
+TURKIYE PRO NAVIGASYON KURULUMU
+1. Klasoru ZIP'ten cikarin ve VS Code ile acin.
+2. Terminali acin ve sirasiyla su komutlari yazin:
+   npm install
+   npm start
+3. Tarayicidan http://localhost:3000 adresine gidin.
